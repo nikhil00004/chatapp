@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Chat Messenger By Nikhil</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+  <div class="app">
+    <div class="topbar">
+      <div class="topbar-brand">💬 <span>Messenger</span></div>
+      <div class="topbar-actions">
+        <a href="profile.html" class="icon-btn" title="Profile">👤</a>
+        <button class="icon-btn" id="logoutBtn" title="Log out">⎋</button>
+      </div>
+    </div>
+
+    <div class="chat-layout">
+      <!-- LEFT: chat list -->
+      <div class="chat-list-panel" id="chatListPanel">
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search users to start a chat...">
+        </div>
+        <div class="chat-list" id="chatList">
+          <div class="empty-state">Loading conversations...</div>
+        </div>
+      </div>
+
+      <!-- RIGHT: active chat -->
+      <div class="chat-panel" id="chatPanel">
+        <div class="chat-header">
+          <button class="back-btn" id="backBtn">←</button>
+          <div class="avatar" id="chatAvatar">?</div>
+          <div class="chat-header-info">
+            <div class="chat-header-name" id="chatHeaderName">Select a chat</div>
+            <div class="chat-header-status" id="chatHeaderStatus"></div>
+          </div>
+        </div>
+
+        <div class="messages-scroll" id="messagesScroll"></div>
+        <div class="typing-indicator" id="typingIndicator"></div>
+
+        <div class="message-input-bar">
+          <textarea id="messageInput" placeholder="Type a message..." rows="1"></textarea>
+          <button class="send-btn" id="sendBtn">➤</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

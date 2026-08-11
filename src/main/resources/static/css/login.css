@@ -1,0 +1,7 @@
+/* login.css / register.css share the .auth-* classes defined in style.css.
+   This file is intentionally small - kept separate per the requested
+   file structure so login-specific tweaks don't affect chat.css. */
+
+.auth-page {
+  background: linear-gradient(160deg, #eef0ff 0%, #f4f5f9 60%);
+}

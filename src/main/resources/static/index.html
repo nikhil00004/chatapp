@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Messenger</title>
+  <script>
+    // Entry point: send the visitor to the chat screen if logged in, else login.
+    fetch('/api/auth/me', { credentials: 'same-origin' })
+      .then(res => { window.location.href = res.ok ? 'chat.html' : 'login.html'; })
+      .catch(() => { window.location.href = 'login.html'; });
+  </script>
+</head>
+<body></body>
+</html>

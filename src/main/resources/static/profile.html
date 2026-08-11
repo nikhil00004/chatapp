@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>My Profile - Chat Messenger</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .profile-page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .profile-header a { font-size: 20px; }
+    .profile-card {
+      background: var(--color-surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 22px;
+      text-align: center;
+    }
+    .profile-card .avatar {
+      width: 84px;
+      height: 84px;
+      font-size: 28px;
+      margin: 0 auto 14px;
+    }
+    .profile-field {
+      text-align: left;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .profile-field:last-of-type { border-bottom: none; }
+    .profile-field-label {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .profile-field-value { font-size: 15px; margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <div class="profile-page">
+    <div class="profile-header">
+      <a href="chat.html">←</a>
+      <h1 style="font-size:18px;margin:0;">My Profile</h1>
+    </div>
+
+    <div class="profile-card" id="profileCard">
+      <div class="empty-state">Loading...</div>
+    </div>
+
+    <button class="btn btn-primary btn-block" id="logoutBtn" style="margin-top:20px;">Log Out</button>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
